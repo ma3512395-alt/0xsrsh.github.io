@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soroosh Ghaffari — Backend Engineer</title>
+<meta name="description" content="Senior backend engineer, 10+ years in production Python. Django REST Framework, FastAPI, AI/LLM integration, and Web3 systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EDF1F5;
+  --paper-2:#F7F9FB;
+  --ink:#131F2A;
+  --ink-soft:#4A5A69;
+  --rule:#C6D0DA;
+  --backend:#1A3D5C;
+  --ai:#6B3FA0;
+  --web3:#0E6E62;
+  --app:#9A5324;
+  --measure:74ch;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;
+  line-height:1.62;
+}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px 96px}
+
+/* ---------- masthead ---------- */
+.mast{padding:76px 0 34px;border-bottom:1px solid var(--rule)}
+h1{
+  font-family:"Space Grotesk",sans-serif;
+  font-weight:700;
+  font-size:clamp(2.5rem,7vw,4.1rem);
+  line-height:1.02;
+  letter-spacing:-.03em;
+  margin:0 0 14px;
+}
+.role{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.78rem;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin:0 0 26px;
+}
+.meta{
+  display:flex;flex-wrap:wrap;gap:10px 26px;
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.82rem;
+  color:var(--ink-soft);
+}
+.meta a{color:var(--backend);text-decoration:none;border-bottom:1px solid var(--rule)}
+.meta a:hover{border-bottom-color:currentColor}
+
+/* ---------- thesis ---------- */
+.thesis{
+  max-width:var(--measure);
+  padding:34px 0 30px;
+  font-size:1.075rem;
+  border-bottom:1px solid var(--rule);
+}
+.thesis p{margin:0 0 1em}
+.thesis p:last-child{margin-bottom:0}
+.pull{
+  font-family:"Space Grotesk",sans-serif;
+  font-weight:500;
+  font-size:1.3rem;
+  line-height:1.35;
+  letter-spacing:-.015em;
+  margin:0 0 1.1em;
+}
+
+/* ---------- filter ---------- */
+.filterbar{
+  position:sticky;top:0;z-index:20;
+  background:var(--paper);
+  border-bottom:1px solid var(--rule);
+  padding:14px 0;
+  margin-bottom:8px;
+}
+.filterbar .inner{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.flabel{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-soft);margin-right:6px;
+}
+.chip{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.78rem;
+  padding:5px 13px;
+  border:1px solid var(--rule);
+  border-radius:2px;
+  background:transparent;
+  color:var(--ink-soft);
+  cursor:pointer;
+  transition:background .16s,color .16s,border-color .16s;
+}
+.chip:hover{border-color:var(--ink-soft)}
+.chip:focus-visible{outline:2px solid var(--backend);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper-2)}
+.chip[data-d="backend"][aria-pressed="true"]{background:var(--backend);border-color:var(--backend)}
+.chip[data-d="ai"][aria-pressed="true"]{background:var(--ai);border-color:var(--ai)}
+.chip[data-d="web3"][aria-pressed="true"]{background:var(--web3);border-color:var(--web3)}
+.chip[data-d="app"][aria-pressed="true"]{background:var(--app);border-color:var(--app)}
+
+/* ---------- sections ---------- */
+section{padding:46px 0 8px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+h2{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.72rem;font-weight:500;
+  letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-soft);
+  margin:0 0 26px;
+}
+
+/* ---------- work cards ---------- */
+.work{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.card{background:var(--paper-2);padding:22px 22px 24px;transition:opacity .22s}
+.card h3{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:1.16rem;font-weight:700;letter-spacing:-.015em;
+  margin:0 0 3px;
+}
+.card .sub{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-soft);margin:0 0 13px;
+}
+.card p{margin:0 0 14px;font-size:.94rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.66rem;letter-spacing:.06em;
+  padding:3px 8px;border-radius:2px;
+  border:1px solid currentColor;
+}
+.t-backend{color:var(--backend)}
+.t-ai{color:var(--ai)}
+.t-web3{color:var(--web3)}
+.t-app{color:var(--app)}
+.card .lnk{display:inline-block;margin:0 0 13px;font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--backend);text-decoration:none;border-bottom:1px solid var(--rule)}
+.card .lnk:hover{border-bottom-color:currentColor}
+
+/* ---------- roles ---------- */
+.role-item{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:0 0 30px}
+.role-item:last-child{padding-bottom:8px}
+.when{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.76rem;color:var(--ink-soft);padding-top:5px;
+}
+.role-item h3{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:1.1rem;font-weight:700;letter-spacing:-.01em;margin:0 0 2px;
+}
+.org{color:var(--ink-soft);font-size:.92rem;margin:0 0 12px}
+.role-item ul{margin:0;padding-left:17px;max-width:var(--measure)}
+.role-item li{margin-bottom:7px;font-size:.95rem;transition:opacity .22s}
+.role-item li b{font-weight:600}
+
+/* ---------- skills ---------- */
+.skills{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.srow{background:var(--paper-2);padding:15px 20px;display:grid;grid-template-columns:158px 1fr;gap:22px;transition:opacity .22s}
+.skey{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.74rem;letter-spacing:.05em;color:var(--ink-soft);padding-top:2px;
+}
+.sval{font-size:.93rem}
+
+/* ---------- simple rows ---------- */
+.line{display:grid;grid-template-columns:190px 1fr;gap:30px;margin-bottom:13px;max-width:var(--measure)}
+.line .when{padding-top:1px}
+
+footer{padding:44px 0 0;font-family:"IBM Plex Mono",monospace;font-size:.74rem;color:var(--ink-soft)}
+footer a{color:var(--backend)}
+
+.dim{opacity:.17}
+
+@media (max-width:720px){
+  .wrap{padding:0 20px 64px}
+  .mast{padding:48px 0 28px}
+  .role-item,.line{grid-template-columns:1fr;gap:6px}
+  .srow{grid-template-columns:1fr;gap:5px}
+  .work{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+@media print{
+  :root{--paper:#fff;--paper-2:#fff;--rule:#999}
+  .filterbar{display:none}
+  .dim{opacity:1!important}
+  body{font-size:10.5pt;line-height:1.42}
+  .wrap{max-width:none;padding:0}
+  .mast{padding:0 0 14px}
+  h1{font-size:26pt}
+  section{padding:18px 0 4px;break-inside:avoid}
+  .card,.role-item,.srow{break-inside:avoid}
+  a{text-decoration:none;color:#000}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="mast">
+  <h1>Soroosh Ghaffari</h1>
+  <p class="role">Software Engineer &nbsp;·&nbsp; Python / Django REST Framework &nbsp;·&nbsp; AI, Web3 &amp; Product</p>
+  <div class="meta">
+    <span>Karaj, Iran — working remote</span>
+    <a href="mailto:0xSoroosh@gmail.com">0xSoroosh@gmail.com</a>
+    <a href="https://github.com/0xSrsh">github.com/0xSrsh</a>
+    <a href="https://linkedin.com/in/0xSoroosh">linkedin.com/in/0xSoroosh</a>
+  </div>
+</header>
+
+<div class="thesis">
+  <p class="pull">The domains have changed. The work hasn't.</p>
+  <p>Software engineer, 10+ years in production Python. I build the systems consumer products run on — Django REST Framework and FastAPI services designed end to end — and I ship the clients on top of them: Flutter and React Native apps in both stores, Telegram mini-apps, web front ends. It usually starts from a brief that isn't finished yet and ends at something live.</p>
+  <p>That work has landed in three places. <b>AI products</b>: OpenAI and LangChain in production, with the streaming, retry policy, cost control and failure handling that separates a service from a demo. <b>Web3 systems</b>: Solidity contracts deployed to BNB Chain, and Telegram mini-apps for a platform that passed 500,000 registered users. <b>Financial and marketplace backends</b>: a token economy with escrow-backed peer-to-peer trades, built for correctness under concurrency.</p>
+  <p>Sole backend engineer on a mobile app live on both the App Store and Google Play with server-validated subscription billing. Six years fully remote, delivering for clients across European and North American markets and presenting to them directly.</p>
+</div>
+
+<div class="filterbar">
+  <div class="inner">
+    <span class="flabel">View as</span>
+    <button class="chip" data-d="all" aria-pressed="true">Everything</button>
+    <button class="chip" data-d="backend" aria-pressed="false">Backend / Django</button>
+    <button class="chip" data-d="ai" aria-pressed="false">AI / LLM</button>
+    <button class="chip" data-d="web3" aria-pressed="false">Web3</button>
+    <button class="chip" data-d="app" aria-pressed="false">App / Frontend</button>
+  </div>
+</div>
+
+<section>
+  <h2>Selected work</h2>
+  <div class="work">
+
+    <article class="card" data-d="backend app">
+      <h3>0xLog</h3>
+      <p class="sub">Open source · published on PyPI</p>
+      <a class="lnk" href="https://github.com/0xSrsh/0xLog">github.com/0xSrsh/0xLog &rarr;</a>
+      <p>Terminal time tracker built to stay out of a developer's way. Reads the current Git branch and tags the task with it, matches partial names when stopping, and runs as a live TUI that intercepts system shutdown so open timers close cleanly. Data is a single human-readable JSON file with stable task UUIDs, syncable across machines by symlink. MIT licensed, with tests, contribution guide and security policy.</p>
+      <div class="tags"><span class="tag t-backend">Python</span><span class="tag t-backend">PyPI packaging</span><span class="tag t-app">Terminal UI</span><span class="tag t-backend">MIT</span></div>
+    </article>
+
+    <article class="card" data-d="backend ai app">
+      <h3>LiveHim</h3>
+      <p class="sub">Live on App Store &amp; Google Play</p>
+      <p>AI consultation app. Sole backend engineer — owned system architecture, product design, and the AI service layer, and directed a junior Flutter developer through client implementation. Integrated Apple and Google subscription billing with server-side receipt validation.</p>
+      <div class="tags"><span class="tag t-backend">Django REST Framework</span><span class="tag t-ai">OpenAI</span><span class="tag t-app">Flutter</span><span class="tag t-app">iOS / Android</span></div>
+    </article>
+
+    <article class="card" data-d="ai backend app">
+      <h3>Ragify</h3>
+      <p class="sub">SaaS — retrieval-augmented chatbots</p>
+      <p>A platform for turning your own documents and sources into working chatbots. Users upload their material, the system builds a retrieval layer over it, and the resulting assistant is usable either through the built-in interface or embedded elsewhere via API.</p>
+      <div class="tags"><span class="tag t-ai">RAG</span><span class="tag t-ai">LLM</span><span class="tag t-backend">SaaS API</span><span class="tag t-app">Web UI</span></div>
+    </article>
+
+    <article class="card" data-d="backend web3 app">
+      <h3>XBUT</h3>
+      <p class="sub">Social commerce platform</p>
+      <p>Internal token economy with escrow-backed peer-to-peer trades, direct messaging and group chat. Built for financial correctness under concurrency: atomic transactions, database-level locking, and an auditable escrow state machine.</p>
+      <div class="tags"><span class="tag t-backend">DRF</span><span class="tag t-backend">PostgreSQL</span><span class="tag t-web3">Token economy</span><span class="tag t-app">Flutter</span></div>
+    </article>
+
+    <article class="card" data-d="web3 backend app">
+      <h3>Maiga</h3>
+      <p class="sub">predict.maiga.ai — prediction market</p>
+      <p>Web3 prediction market on BNB Chain. Wrote and deployed the Solidity contracts, built the backend integration layer, and delivered the consumer front end on top of it.</p>
+      <div class="tags"><span class="tag t-web3">Solidity</span><span class="tag t-web3">BNB Chain</span><span class="tag t-backend">Python</span><span class="tag t-app">Web front end</span></div>
+    </article>
+
+    <article class="card" data-d="web3 backend app">
+      <h3>QBX</h3>
+      <p class="sub">500,000+ registered users</p>
+      <p>Telegram bot and mini-app platform, grown to over half a million registered users. Owned the Python backend and the smart contract interaction layer that connected it on-chain.</p>
+      <div class="tags"><span class="tag t-backend">Python</span><span class="tag t-web3">Smart contracts</span><span class="tag t-app">Telegram Mini App</span></div>
+    </article>
+
+    <article class="card" data-d="backend app">
+      <h3>Ultimate&nbsp;I</h3>
+      <p class="sub">Recovered mid-implementation</p>
+      <p>Express.js and React Native product handed over half-finished by a previous team. Reverse-engineered an unfamiliar codebase, restored delivery, and drove it to completion.</p>
+      <div class="tags"><span class="tag t-backend">Node.js</span><span class="tag t-backend">Express</span><span class="tag t-app">React Native</span></div>
+    </article>
+
+    <article class="card" data-d="backend ai">
+      <h3>Parviz</h3>
+      <p class="sub">+35% average supplier sales</p>
+      <p>Automated market-intelligence and repricing engine for Digikala sellers. Continuous data collection across competing listings feeding a real-time pricing decision loop.</p>
+      <div class="tags"><span class="tag t-backend">Django</span><span class="tag t-backend">Celery</span><span class="tag t-ai">Decision engine</span></div>
+    </article>
+
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="role-item">
+    <div class="when">Sep 2023 — Present</div>
+    <div>
+      <h3>Software Engineer</h3>
+      <p class="org">Gaply.org — remote</p>
+      <ul>
+        <li data-d="backend ai web3"><b>Own end-to-end product delivery</b> for international clients across European and North American markets — translating incomplete briefs into technical specifications, system architecture and production implementations, and presenting directly to stakeholders.</li>
+        <li data-d="ai"><b>Built AI-powered APIs</b> integrating OpenAI services with streaming responses, retry and timeout handling, and graceful degradation under provider failure. Authored the documentation that cut onboarding time for new developers.</li>
+        <li data-d="web3"><b>Architected blockchain-integrated Telegram mini-apps</b> — backend systems, wallet and token flows, and contract interactions behind consumer-facing gaming and social products.</li>
+        <li data-d="ai backend"><b>Work AI-assisted</b> as a core part of daily delivery, using Claude Code and Codex for implementation, refactoring and testing, while independently reviewing and correcting generated code rather than shipping it unchecked.</li>
+        <li data-d="backend"><b>Refactored legacy codebases</b> against SOLID principles and design patterns, cutting maintenance cost and accelerating subsequent feature delivery.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="role-item">
+    <div class="when">May 2020 — Present</div>
+    <div>
+      <h3>Backend Engineer &amp; Technical Consultant</h3>
+      <p class="org">Independent</p>
+      <ul>
+        <li data-d="backend ai web3">Designed and delivered backend systems for commercial products across mobile, marketplace and blockchain — including LiveHim, XBUT and Parviz.</li>
+        <li data-d="backend">Delivered web applications and technical consulting to 15+ small and medium businesses, concentrated in e-commerce.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="role-item">
+    <div class="when">Sep 2019 — May 2020</div>
+    <div>
+      <h3>Backend Developer</h3>
+      <p class="org">Faceit.ir</p>
+      <ul>
+        <li data-d="backend">Built a newsroom automation system with an integrated CMS using Django and Wagtail, automating editorial workflow end to end.</li>
+        <li data-d="backend">Additionally served as Chief Editor of the company's technology newsletter.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="role-item">
+    <div class="when">Sep 2013 — Sep 2015</div>
+    <div>
+      <h3>Co-Founder &amp; Backend Developer</h3>
+      <p class="org">SohaICT</p>
+      <ul>
+        <li data-d="backend">Co-founded a software consultancy serving regional clients including the South Khorasan Chamber of Commerce.</li>
+        <li data-d="backend">Built the Chamber's e-learning and online examination platform, enabling remote issuance of merchantry certificates for merchants in outlying border towns.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="role-item">
+    <div class="when">May 2013 — Sep 2013</div>
+    <div>
+      <h3>Software Engineering Intern</h3>
+      <p class="org">Iran Transfo — Tehran</p>
+      <ul>
+        <li data-d="backend">Interned in the IT department of a major Ministry of Energy contractor — first exposure to the role software plays inside a large industrial organisation.</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<section>
+  <h2>Technical skills</h2>
+  <div class="skills">
+    <div class="srow" data-d="backend"><div class="skey">Core backend</div><div class="sval">Python · Django · Django REST Framework · FastAPI · Flask · RESTful API design · OpenAPI · GraphQL · microservices · PyPI packaging and distribution</div></div>
+    <div class="srow" data-d="ai"><div class="skey">AI / LLM</div><div class="sval">OpenAI API · LangChain · RAG pipelines · LLM agent tooling · prompt engineering · streaming, structured output, token and cost management · AI-assisted engineering with Claude Code and Codex</div></div>
+    <div class="srow" data-d="web3"><div class="skey">Blockchain</div><div class="sval">Solidity · smart contract development, deployment and testing · BNB Chain · Ethereum · Solana · token standards · wallet integration · escrow and token-economy design · Telegram mini-app integration</div></div>
+    <div class="srow" data-d="backend ai web3"><div class="skey">Data &amp; async</div><div class="sval">PostgreSQL · MySQL · MongoDB · Redis · Elasticsearch · schema design, indexing and query optimization · Celery · RabbitMQ · Apache Kafka · web crawler development · Selenium</div></div>
+    <div class="srow" data-d="backend app"><div class="skey">JavaScript &amp; web</div><div class="sval">JavaScript (ES6+) · TypeScript · Node.js · Express.js · React · HTML · CSS · npm package publishing</div></div>
+    <div class="srow" data-d="app"><div class="skey">Mobile &amp; app</div><div class="sval">Flutter · React Native · Expo · App Store and Google Play release process · in-app subscription billing with server-side receipt validation · Telegram Mini Apps</div></div>
+    <div class="srow" data-d="backend ai web3"><div class="skey">Infrastructure</div><div class="sval">Docker · Linux server administration · Nginx · Gunicorn · Git / GitFlow · CI/CD · production deployment and debugging</div></div>
+    <div class="srow" data-d="backend"><div class="skey">Security</div><div class="sval">CEH certified · OWASP practices · JWT · authentication, authorization and RBAC design</div></div>
+    <div class="srow" data-d="backend ai web3"><div class="skey">Practice</div><div class="sval">SOLID · DRY · design patterns · TDD · unit and integration testing · Agile / Scrum · code review · technical documentation · mentoring</div></div>
+    <div class="srow" data-d="backend"><div class="skey">Also</div><div class="sval">Go · Rust · PHP · C++ · Java · Wagtail · Laravel · CodeIgniter</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="line"><div class="when">2014 — 2018</div><div><b>M.Sc., Information Security</b><br>Shiraz University</div></div>
+  <div class="line"><div class="when">2010 — 2014</div><div><b>B.Sc., Information Technology Engineering</b><br>Birjand University</div></div>
+</section>
+
+<section>
+  <h2>Also</h2>
+  <div class="line"><div class="when">Writing</div><div>Technical author for Faradars, one of Iran's largest online technology education platforms.</div></div>
+  <div class="line"><div class="when">Editorial</div><div>Chief Editor of Faceit's technology newsletter. Earlier: photojournalist and reporter for Iranian press.</div></div>
+  <div class="line"><div class="when">Languages</div><div>Persian (native) · English (professional working proficiency)</div></div>
+</section>
+
+<footer>
+  Updated July 2026 · <a href="mailto:0xSoroosh@gmail.com">0xSoroosh@gmail.com</a>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('[data-d]:not(.chip)'));
+
+  function apply(d){
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c.dataset.d === d)); });
+    items.forEach(function(el){
+      if(d === 'all'){ el.classList.remove('dim'); return; }
+      var has = (' ' + el.dataset.d + ' ').indexOf(' ' + d + ' ') > -1;
+      el.classList.toggle('dim', !has);
+    });
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      apply(c.getAttribute('aria-pressed') === 'true' ? 'all' : c.dataset.d);
+    });
+  });
+})();
+</script>
+</body>
+</html>
